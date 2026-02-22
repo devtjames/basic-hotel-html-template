@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login - Prestige Hotel</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+
+<div class="w-full max-w-md bg-white p-8 rounded-xl shadow-lg">
+    <h2 class="text-2xl font-bold mb-6 text-center">Admin Login</h2>
+
+    <form class="space-y-4">
+        <label class="block">
+            <span class="text-gray-700 font-semibold">Email</span>
+            <input type="email" placeholder="admin@example.com" class="mt-1 block w-full border rounded-lg p-2">
+        </label>
+        <label class="block relative">
+            <span class="text-gray-700 font-semibold">Password</span>
+            <input id="password" type="password" placeholder="********" class="mt-1 block w-full border rounded-lg p-2 pr-10">
+            
+            <!-- Eye Icon -->
+            <button type="button" id="togglePassword" class="absolute right-2 top-9 text-gray-400">
+                👁️
+            </button>
+        </label>
+        <a href="dashboard.html" class="w-full bg-blue-600 text-white py-2 rounded-lg mt-2 hover:bg-blue-700 transition">Login</a>
+    </form>
+
+    <p class="mt-4 text-center text-gray-600">Don't have an account? <a href="register.html" class="text-blue-600 hover:underline">Register</a></p>
+</div>
+
+<script>
+    const togglePassword = document.getElementById('togglePassword');
+    const password = document.getElementById('password');
+
+    togglePassword.addEventListener('click', () => {
+        const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+        password.setAttribute('type', type);
+    });
+</script>
+</body>
+</html>

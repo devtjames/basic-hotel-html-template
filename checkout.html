@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - Prestige Hotel</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full bg-white shadow z-50">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex justify-between items-center h-16">
+            <div class="text-xl font-bold">Prestige Hotel</div>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="hover:text-blue-600">Home</a>
+                <a href="rooms.html" class="hover:text-blue-600">Rooms</a>
+                <a href="amenities.html" class="hover:text-blue-600">Amenities</a>
+                <a href="hall.html" class="hover:text-blue-600">Hall</a>
+                <a href="contact.html" class="hover:text-blue-600">Contact</a>
+            </div>
+
+            <div class="hidden md:block">
+                <a href="booking.html" class="bg-blue-600 text-white px-5 py-2 rounded-lg">Book Now</a>
+            </div>
+
+            <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+        </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden bg-white border-t md:hidden">
+        <div class="flex flex-col p-4 space-y-4">
+            <a href="index.html">Home</a>
+            <a href="rooms.html" class="text-blue-600 font-semibold">Rooms</a>
+            <a href="amenities.html">Amenities</a>
+            <a href="hall.html">Hall</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="bg-blue-600 text-white py-2 rounded">Book Now</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO BANNER -->
+<section class="relative h-40 mt-16 bg-blue-600 text-white flex items-center justify-center">
+    <h1 class="text-3xl font-bold">Checkout</h1>
+</section>
+
+<!-- BREADCRUMB -->
+<div class="max-w-7xl mx-auto px-4 py-4 text-gray-600">
+    <a href="index.html" class="hover:text-blue-600">Home</a> / 
+    <a href="rooms.html" class="hover:text-blue-600">Rooms</a> / 
+    <span>Checkout</span>
+</div>
+
+<!-- CHECKOUT SECTION -->
+<section class="max-w-7xl mx-auto px-4 py-10 grid md:grid-cols-2 gap-8">
+    <!-- Left: Guest Information Form -->
+    <div class="bg-white p-6 rounded-xl shadow space-y-4">
+        <h2 class="text-2xl font-bold mb-4">Guest Information</h2>
+        <label class="block">
+            Full Name
+            <input type="text" placeholder="John Doe" class="border rounded-lg p-2 w-full mt-1">
+        </label>
+        <label class="block">
+            Email
+            <input type="email" placeholder="john@example.com" class="border rounded-lg p-2 w-full mt-1">
+        </label>
+        <label class="block">
+            Phone
+            <input type="tel" placeholder="+234 000 000 0000" class="border rounded-lg p-2 w-full mt-1">
+        </label>
+        <label class="block">
+            Special Requests
+            <textarea placeholder="Any requests?" class="border rounded-lg p-2 w-full mt-1"></textarea>
+        </label>
+
+        <!-- Payment Options -->
+        <h3 class="text-xl font-bold mt-6">Payment Method</h3>
+        <div class="mt-2 space-y-2">
+            <label class="flex items-center space-x-2">
+                <input type="radio" name="payment" checked>
+                <span>Pay on Arrival</span>
+            </label>
+            <label class="flex items-center space-x-2">
+                <input type="radio" name="payment">
+                <span>Credit/Debit Card</span>
+            </label>
+            <label class="flex items-center space-x-2">
+                <input type="radio" name="payment">
+                <span>PayPal</span>
+            </label>
+        </div>
+    </div>
+
+    <!-- Right: Booking Summary -->
+    <div class="bg-white p-6 rounded-xl shadow space-y-4">
+        <h2 class="text-2xl font-bold mb-4">Booking Summary</h2>
+        
+        <div class="flex justify-between">
+            <span>Room:</span>
+            <span>Executive Room</span>
+        </div>
+
+        <div class="flex justify-between">
+            <span>Check-in:</span>
+            <span>2026-03-01</span>
+        </div>
+
+        <div class="flex justify-between">
+            <span>Check-out:</span>
+            <span>2026-03-05</span>
+        </div>
+
+        <div class="flex justify-between">
+            <span>Guests:</span>
+            <span>2</span>
+        </div>
+
+        <div class="flex justify-between font-bold text-blue-600 text-xl mt-4">
+            <span>Total:</span>
+            <span>$480</span>
+        </div>
+
+        <button class="bg-blue-600 text-white px-6 py-3 rounded-lg w-full mt-4 text-lg">Confirm Booking & Pay</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white pt-16 pb-6">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-10">
+        <div>
+            <h3 class="text-xl font-bold mb-4">Prestige Hotel</h3>
+            <p class="text-gray-400 mb-4">Comfort and relaxation with quality service and modern facilities.</p>
+            <p class="text-gray-400">Ibadan, Nigeria</p>
+        </div>
+        <div>
+            <h3 class="font-bold mb-4">Quick Links</h3>
+            <ul class="space-y-2 text-gray-400">
+                <li><a href="index.html" class="hover:text-white">Home</a></li>
+                <li><a href="rooms.html" class="hover:text-white">Rooms</a></li>
+                <li><a href="amenities.html" class="hover:text-white">Amenities</a></li>
+                <li><a href="hall.html" class="hover:text-white">Hall</a></li>
+                <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3 class="font-bold mb-4">Services</h3>
+            <ul class="space-y-2 text-gray-400">
+                <li>Room Booking</li>
+                <li>Event Hall</li>
+                <li>Swimming Pool</li>
+                <li>Restaurant</li>
+                <li>Parking</li>
+            </ul>
+        </div>
+        <div>
+            <h3 class="font-bold mb-4">Contact Us</h3>
+            <ul class="space-y-2 text-gray-400">
+                <li>Phone: +234 000 000 0000</li>
+                <li>Email: info@hotel.com</li>
+                <li>Open: 24 Hours</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="border-t border-gray-700 mt-10 pt-6">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
+            <p>© 2026 Prestige Hotel. All rights reserved.</p>
+            <p>Designed by Prestige Alliance Tech</p>
+        </div>
+    </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="backToTop"
+    class="fixed bottom-6 right-6 bg-blue-600 text-white p-3 rounded-full shadow-lg hidden">
+    ↑
+</button>
+
+<script>
+
+// Mobile Menu
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+});
+
+
+// Hero Slider
+let slides = document.querySelectorAll(".slide");
+let current = 0;
+
+function changeSlide() {
+
+    slides[current].classList.remove("opacity-100");
+    slides[current].classList.add("opacity-0");
+
+    current++;
+    if (current >= slides.length) {
+        current = 0;
+    }
+
+    slides[current].classList.remove("opacity-0");
+    slides[current].classList.add("opacity-100");
+}
+
+setInterval(changeSlide, 4000);
+
+
+// Show button when scrolling
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+        backToTop.classList.remove("hidden");
+    } else {
+        backToTop.classList.add("hidden");
+    }
+});
+
+// Scroll to top
+backToTop.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+</script>
+
+</body>
+</html>
